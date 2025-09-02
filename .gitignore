@@ -1,0 +1,17 @@
+# Arquivos gerados pelo STM32CubeIDE
+/build/
+/Debug/
+/Release/
+
+# Arquivos de configuração do Eclipse/CubeIDE
+.settings/
+.project
+.cproject
+.mxproject
+
+# Arquivos de usuário e temporários
+*.user
+*.userprefs
+*.bak
+*.tmp
+*~
